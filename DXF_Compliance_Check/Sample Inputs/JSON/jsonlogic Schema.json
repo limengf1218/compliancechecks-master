@@ -1,0 +1,49 @@
+[
+  {
+    "if": [
+      { "<": [{ "var": "variable_name_1" }, threshold_value_1] },
+      false,
+      true
+    ]
+  },
+  {
+    "if": [
+      { "<": [{ "var": "variable_name_2" }, threshold_value_2] },
+      false,
+      true
+    ]
+  },
+  {
+    "if": [
+      { "<": [{ "var": "variable_name_3" }, threshold_value_3] },
+      false,
+      true
+    ]
+  },
+  {
+    "and": [
+      { "<": [ { "var": "variable_name_4" }, lower_limit_1 ] },
+      { ">=": [ { "var": "variable_name_5" }, min_value_1 ] },
+      { ">=": [ { "var": "variable_name_6" }, min_value_2 ] },
+      { ">=": [ { "var": "variable_name_7" }, min_value_3 ] }
+    ]
+  },
+  {
+    "and": [
+      { ">=": [ { "var": "variable_name_4" }, lower_limit_1 ] },
+      { "<": [ { "var": "variable_name_4" }, upper_limit_1 ] },
+      { ">=": [ { "var": "variable_name_5" }, min_value_4 ] },
+      { ">=": [ { "var": "variable_name_6" }, min_value_5 ] },
+      { ">=": [ { "var": "variable_name_7" }, min_value_6 ] }
+    ]
+  },
+  {
+    "and": [
+      { ">=": [ { "var": "variable_name_4" }, lower_limit_2 ] },
+      { "<": [ { "var": "variable_name_4" }, upper_limit_2 ] },
+      { ">=": [ { "var": "variable_name_5" }, min_value_7 ] },
+      { ">=": [ { "var": "variable_name_6" }, min_value_8 ] },
+      { ">=": [ { "var": "variable_name_7" }, min_value_9 ] }
+    ]
+  }
+]

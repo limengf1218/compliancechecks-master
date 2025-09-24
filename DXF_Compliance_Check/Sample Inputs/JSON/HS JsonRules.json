@@ -1,0 +1,66 @@
+[
+  {
+    "if": [
+      { "<": [{ "var": "clear_height" }, 1500] },
+      false,
+      true
+    ]
+  },
+  {
+    "if": [
+      { "<": [{ "var": "hs_ceiling_slab_thickness" }, 300] },
+      false,
+      true
+    ]
+  },
+  {
+    "if": [
+      { "<": [{ "var": "hs_unobstructed_distance" }, 700] },
+      false,
+      true
+    ]
+  },
+  {
+    "and": [
+      { "<": [ { "var": "gfa" }, 40 ] },
+      { ">=": [ { "var": "hs_floor_area" }, 1.44 ] },
+      { ">=": [ { "var": "hs_volume" }, 3.6 ] },
+      { ">=": [ { "var": "hs_square_units" }, 3 ] }
+    ]
+  },
+  {
+    "and": [
+      { ">=": [ { "var": "gfa" }, 40 ] },
+      { "<": [ { "var": "gfa" }, 45 ] },
+      { ">=": [ { "var": "hs_floor_area" }, 1.6 ] },
+      { ">=": [ { "var": "hs_volume" }, 3.6 ] },
+      { ">=": [ { "var": "hs_square_units" }, 3 ] }
+    ]
+  },
+  {
+    "and": [
+      { ">=": [ { "var": "gfa" }, 45 ] },
+      { "<": [ { "var": "gfa" }, 75 ] },
+      { ">=": [ { "var": "hs_floor_area" }, 2.2 ] },
+      { ">=": [ { "var": "hs_volume" }, 5.4 ] },
+      { ">=": [ { "var": "hs_square_units" }, 4 ] }
+    ]
+  },
+  {
+    "and": [
+      { ">=": [ { "var": "gfa" }, 75 ] },
+      { "<": [ { "var": "gfa" }, 140 ] },
+      { ">=": [ { "var": "hs_floor_area" }, 2.8 ] },
+      { ">=": [ { "var": "hs_volume" }, 7.2 ] },
+      { ">=": [ { "var": "hs_square_units" }, 5 ] }
+    ]
+  },
+  {
+    "and": [
+      { ">=": [ { "var": "gfa" }, 140 ] },
+      { ">=": [ { "var": "hs_floor_area" }, 3.4 ] },
+      { ">=": [ { "var": "hs_volume" }, 9 ] },
+      { ">=": [ { "var": "hs_square_units" }, 6 ] }
+    ]
+  }
+]
